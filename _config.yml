@@ -2,7 +2,7 @@ title: Nordan 2026
 email: janne.grohn@uef.fi
 preposition: at
 description: >-
-baseurl: "" # the subpath of your site, e.g. /blog
+baseurl: "/nordan-2026"
 url: "https://nordan-conference.github.io" # the base hostname & protocol for your site, e.g. https://example.com
 
 # Build settings
